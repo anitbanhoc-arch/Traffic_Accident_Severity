@@ -1,0 +1,256 @@
+|--- numerical__Number_of_vehicles_involved <= 1.50
+|   |--- numerical__Hour <= 19.50
+|   |   |--- categorical__Day_of_week_Saturday <= 0.50
+|   |   |   |--- categorical__Types_of_Junction_No junction <= 0.50
+|   |   |   |   |--- categorical__Type_of_collision_Collision with animals <= 0.50
+|   |   |   |   |   |--- categorical__Driving_experience_Above 10yr <= 0.50
+|   |   |   |   |   |   |--- categorical__Owner_of_vehicle_Unknown <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Area_accident_occured_Office areas <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Area_accident_occured_Office areas >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Owner_of_vehicle_Unknown >  0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Driving_experience_Above 10yr >  0.50
+|   |   |   |   |   |   |--- numerical__Hour <= 9.50
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Monday <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Monday >  0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |   |--- numerical__Hour >  9.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 14.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  14.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Type_of_collision_Collision with animals >  0.50
+|   |   |   |   |   |--- categorical__Area_accident_occured_Other <= 0.50
+|   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |--- categorical__Area_accident_occured_Other >  0.50
+|   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |--- categorical__Types_of_Junction_No junction >  0.50
+|   |   |   |   |--- categorical__Road_surface_type_Asphalt roads <= 0.50
+|   |   |   |   |   |--- categorical__Service_year_of_vehicle_5-10yrs <= 0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Service_year_of_vehicle_5-10yrs >  0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Road_surface_type_Asphalt roads >  0.50
+|   |   |   |   |   |--- numerical__Hour <= 7.50
+|   |   |   |   |   |   |--- categorical__Weather_conditions_Normal <= 0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 3.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  3.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Weather_conditions_Normal >  0.50
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Above 10yr <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Above 10yr >  0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |--- numerical__Hour >  7.50
+|   |   |   |   |   |   |--- categorical__Age_band_of_driver_Under 18 <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Sex_of_driver_Female <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Sex_of_driver_Female >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Age_band_of_driver_Under 18 >  0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 17.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  17.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |--- categorical__Day_of_week_Saturday >  0.50
+|   |   |   |--- categorical__Type_of_vehicle_Pick up upto 10Q <= 0.50
+|   |   |   |   |--- categorical__Lanes_or_Medians_other <= 0.50
+|   |   |   |   |   |--- categorical__Area_accident_occured_Church areas <= 0.50
+|   |   |   |   |   |   |--- categorical__Types_of_Junction_Crossing <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Below 1yr <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Below 1yr >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Types_of_Junction_Crossing >  0.50
+|   |   |   |   |   |   |   |--- categorical__Type_of_vehicle_Automobile <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Type_of_vehicle_Automobile >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Area_accident_occured_Church areas >  0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Lanes_or_Medians_other >  0.50
+|   |   |   |   |   |--- categorical__Defect_of_vehicle_Unknown <= 0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Defect_of_vehicle_Unknown >  0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |--- categorical__Type_of_vehicle_Pick up upto 10Q >  0.50
+|   |   |   |   |--- class: Serious Injury
+|   |--- numerical__Hour >  19.50
+|   |   |--- categorical__Light_conditions_Darkness - no lighting <= 0.50
+|   |   |   |--- categorical__Driving_experience_1-2yr <= 0.50
+|   |   |   |   |--- categorical__Type_of_vehicle_Pick up upto 10Q <= 0.50
+|   |   |   |   |   |--- categorical__Vehicle_driver_relation_Owner <= 0.50
+|   |   |   |   |   |   |--- categorical__Area_accident_occured_Office areas <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Saturday <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Saturday >  0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |   |--- categorical__Area_accident_occured_Office areas >  0.50
+|   |   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain >  0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |--- categorical__Vehicle_driver_relation_Owner >  0.50
+|   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain <= 0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain >  0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Type_of_vehicle_Pick up upto 10Q >  0.50
+|   |   |   |   |   |--- class: Serious Injury
+|   |   |   |--- categorical__Driving_experience_1-2yr >  0.50
+|   |   |   |   |--- categorical__Age_band_of_driver_31-50 <= 0.50
+|   |   |   |   |   |--- class: Fatal injury
+|   |   |   |   |--- categorical__Age_band_of_driver_31-50 >  0.50
+|   |   |   |   |   |--- class: Slight Injury
+|   |   |--- categorical__Light_conditions_Darkness - no lighting >  0.50
+|   |   |   |--- class: Serious Injury
+|--- numerical__Number_of_vehicles_involved >  1.50
+|   |--- categorical__Age_band_of_driver_Unknown <= 0.50
+|   |   |--- categorical__Day_of_week_Friday <= 0.50
+|   |   |   |--- categorical__Types_of_Junction_Crossing <= 0.50
+|   |   |   |   |--- numerical__Hour <= 6.50
+|   |   |   |   |   |--- numerical__Number_of_vehicles_involved <= 2.50
+|   |   |   |   |   |   |--- numerical__Hour <= 1.50
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_2-5yr <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_2-5yr >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- numerical__Hour >  1.50
+|   |   |   |   |   |   |   |--- categorical__Types_of_Junction_Y Shape <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Types_of_Junction_Y Shape >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- numerical__Number_of_vehicles_involved >  2.50
+|   |   |   |   |   |   |--- categorical__Defect_of_vehicle_No defect <= 0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Defect_of_vehicle_No defect >  0.50
+|   |   |   |   |   |   |   |--- categorical__Educational_level_Junior high school <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |   |   |--- categorical__Educational_level_Junior high school >  0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |--- numerical__Hour >  6.50
+|   |   |   |   |   |--- categorical__Service_year_of_vehicle_Above 10yr <= 0.50
+|   |   |   |   |   |   |--- categorical__Day_of_week_Wednesday <= 0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 17.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  17.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Day_of_week_Wednesday >  0.50
+|   |   |   |   |   |   |   |--- categorical__Vehicle_movement_Unknown <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Vehicle_movement_Unknown >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Service_year_of_vehicle_Above 10yr >  0.50
+|   |   |   |   |   |   |--- categorical__Road_surface_conditions_Dry <= 0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Road_surface_conditions_Dry >  0.50
+|   |   |   |   |   |   |   |--- categorical__Vehicle_movement_Turnover <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Vehicle_movement_Turnover >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |--- categorical__Types_of_Junction_Crossing >  0.50
+|   |   |   |   |--- numerical__Hour <= 19.50
+|   |   |   |   |   |--- numerical__Hour <= 18.50
+|   |   |   |   |   |   |--- categorical__Educational_level_Elementary school <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Road_surface_type_Gravel roads <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Road_surface_type_Gravel roads >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Educational_level_Elementary school >  0.50
+|   |   |   |   |   |   |   |--- categorical__Defect_of_vehicle_No defect <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Defect_of_vehicle_No defect >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- numerical__Hour >  18.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- numerical__Hour >  19.50
+|   |   |   |   |   |--- categorical__Light_conditions_Daylight <= 0.50
+|   |   |   |   |   |   |--- categorical__Day_of_week_Thursday <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Below 1yr <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Driving_experience_Below 1yr >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Day_of_week_Thursday >  0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 21.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  21.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Light_conditions_Daylight >  0.50
+|   |   |   |   |   |   |--- categorical__Day_of_week_Wednesday <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Age_band_of_driver_31-50 <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Age_band_of_driver_31-50 >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Day_of_week_Wednesday >  0.50
+|   |   |   |   |   |   |   |--- class: Fatal injury
+|   |   |--- categorical__Day_of_week_Friday >  0.50
+|   |   |   |--- categorical__Area_accident_occured_Outside rural areas <= 0.50
+|   |   |   |   |--- categorical__Light_conditions_Darkness - no lighting <= 0.50
+|   |   |   |   |   |--- categorical__Vehicle_driver_relation_Owner <= 0.50
+|   |   |   |   |   |   |--- categorical__Vehicle_driver_relation_Employee <= 0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Vehicle_driver_relation_Employee >  0.50
+|   |   |   |   |   |   |   |--- categorical__Type_of_vehicle_Stationwagen <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Type_of_vehicle_Stationwagen >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Vehicle_driver_relation_Owner >  0.50
+|   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Lanes_or_Medians_Undivided Two way <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |   |   |--- categorical__Lanes_or_Medians_Undivided Two way >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Road_allignment_Tangent road with flat terrain >  0.50
+|   |   |   |   |   |   |   |--- categorical__Owner_of_vehicle_Owner <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Owner_of_vehicle_Owner >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Light_conditions_Darkness - no lighting >  0.50
+|   |   |   |   |   |--- class: Serious Injury
+|   |   |   |--- categorical__Area_accident_occured_Outside rural areas >  0.50
+|   |   |   |   |--- class: Serious Injury
+|   |--- categorical__Age_band_of_driver_Unknown >  0.50
+|   |   |--- categorical__Owner_of_vehicle_Governmental <= 0.50
+|   |   |   |--- categorical__Educational_level_Above high school <= 0.50
+|   |   |   |   |--- categorical__Pedestrian_movement_Unknown or other <= 0.50
+|   |   |   |   |   |--- categorical__Area_accident_occured_Residential areas <= 0.50
+|   |   |   |   |   |   |--- categorical__Sex_of_driver_Female <= 0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 10.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  10.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Sex_of_driver_Female >  0.50
+|   |   |   |   |   |   |   |--- numerical__Hour <= 6.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- numerical__Hour >  6.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |--- categorical__Area_accident_occured_Residential areas >  0.50
+|   |   |   |   |   |   |--- categorical__Light_conditions_Daylight <= 0.50
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Tuesday <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Day_of_week_Tuesday >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Light_conditions_Daylight >  0.50
+|   |   |   |   |   |   |   |--- categorical__Weather_conditions_Unknown <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |   |--- categorical__Weather_conditions_Unknown >  0.50
+|   |   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Pedestrian_movement_Unknown or other >  0.50
+|   |   |   |   |   |--- categorical__Day_of_week_Saturday <= 0.50
+|   |   |   |   |   |   |--- categorical__Vehicle_driver_relation_Employee <= 0.50
+|   |   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |   |   |--- categorical__Vehicle_driver_relation_Employee >  0.50
+|   |   |   |   |   |   |   |--- class: Serious Injury
+|   |   |   |   |   |--- categorical__Day_of_week_Saturday >  0.50
+|   |   |   |   |   |   |--- class: Slight Injury
+|   |   |   |--- categorical__Educational_level_Above high school >  0.50
+|   |   |   |   |--- categorical__Lanes_or_Medians_Undivided Two way <= 0.50
+|   |   |   |   |   |--- class: Slight Injury
+|   |   |   |   |--- categorical__Lanes_or_Medians_Undivided Two way >  0.50
+|   |   |   |   |   |--- class: Serious Injury
+|   |   |--- categorical__Owner_of_vehicle_Governmental >  0.50
+|   |   |   |--- class: Slight Injury

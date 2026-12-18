@@ -1,0 +1,163 @@
+﻿,0
+numerical__Hour,0.19219053454899757
+numerical__Number_of_vehicles_involved,0.12676572130234084
+categorical__Light_conditions_Darkness - no lighting,0.04304481485749504
+categorical__Day_of_week_Saturday,0.033670852827319506
+categorical__Day_of_week_Wednesday,0.030609387013125575
+categorical__Types_of_Junction_Crossing,0.02814794643371411
+categorical__Age_band_of_driver_Unknown,0.028047839150563483
+categorical__Area_accident_occured_Outside rural areas,0.025705064598756575
+categorical__Vehicle_driver_relation_Owner,0.02204386450686397
+categorical__Type_of_vehicle_Pick up upto 10Q,0.02095747206354037
+categorical__Day_of_week_Friday,0.020126597187231993
+categorical__Road_allignment_Tangent road with flat terrain,0.01991672925835472
+categorical__Sex_of_driver_Female,0.01876948130145977
+categorical__Service_year_of_vehicle_Above 10yr,0.017547211102602125
+categorical__Light_conditions_Daylight,0.0175335131777448
+categorical__Types_of_Junction_No junction,0.016689256027444324
+categorical__Types_of_Junction_Y Shape,0.016146794770009312
+categorical__Driving_experience_Above 10yr,0.015420172239418531
+categorical__Area_accident_occured_Office areas,0.014749450263560898
+categorical__Lanes_or_Medians_Undivided Two way,0.014361944214996912
+categorical__Road_surface_conditions_Dry,0.014147121105106962
+categorical__Defect_of_vehicle_No defect,0.013585197504298615
+categorical__Owner_of_vehicle_Governmental,0.013314483899204867
+categorical__Road_surface_type_Gravel roads,0.013280541321325305
+categorical__Educational_level_Above high school,0.012772614465652168
+categorical__Driving_experience_Below 1yr,0.012229164701174172
+categorical__Type_of_collision_Collision with animals,0.012167713326079348
+categorical__Age_band_of_driver_Under 18,0.012117456126832155
+categorical__Road_surface_type_Asphalt roads,0.0120182942984587
+categorical__Day_of_week_Thursday,0.011831916298689415
+categorical__Age_band_of_driver_31-50,0.01150583914110453
+categorical__Vehicle_driver_relation_Employee,0.01061393748837664
+categorical__Lanes_or_Medians_other,0.010496902674209196
+categorical__Driving_experience_1-2yr,0.01003774620196189
+categorical__Educational_level_Elementary school,0.009941813749496937
+categorical__Vehicle_movement_Unknown,0.009432533240656927
+categorical__Area_accident_occured_Church areas,0.00842894874719775
+categorical__Type_of_vehicle_Stationwagen,0.00827465837596418
+categorical__Vehicle_movement_Turnover,0.008119476745307802
+categorical__Driving_experience_2-5yr,0.007598477703431107
+categorical__Pedestrian_movement_Unknown or other,0.007056073306263377
+categorical__Weather_conditions_Normal,0.006425738959534474
+categorical__Owner_of_vehicle_Unknown,0.006191899877964475
+categorical__Area_accident_occured_Residential areas,0.005762785247950664
+categorical__Day_of_week_Monday,0.005720867475356363
+categorical__Owner_of_vehicle_Owner,0.0055248887773503745
+categorical__Weather_conditions_Unknown,0.005333634895240934
+categorical__Day_of_week_Tuesday,0.004072679341147792
+categorical__Service_year_of_vehicle_5-10yrs,0.003621598379346018
+categorical__Defect_of_vehicle_Unknown,0.002764564579280945
+categorical__Type_of_vehicle_Automobile,0.002595923311618134
+categorical__Educational_level_Junior high school,0.0005698618888773689
+categorical__Driving_experience_No Licence,0.0
+categorical__Driving_experience_Unknown,0.0
+categorical__Educational_level_Writing & reading,0.0
+categorical__Educational_level_Unknown,0.0
+categorical__Vehicle_driver_relation_Other,0.0
+categorical__Driving_experience_5-10yr,0.0
+categorical__Educational_level_Illiterate,0.0
+categorical__Sex_of_driver_Male,0.0
+categorical__Day_of_week_Sunday,0.0
+categorical__Age_band_of_driver_18-30,0.0
+categorical__Age_band_of_driver_Over 51,0.0
+categorical__Educational_level_High school,0.0
+categorical__Sex_of_driver_Unknown,0.0
+categorical__Vehicle_driver_relation_Unknown,0.0
+categorical__Driving_experience_unknown,0.0
+categorical__Defect_of_vehicle_7,0.0
+categorical__Service_year_of_vehicle_Unknown,0.0
+categorical__Service_year_of_vehicle_Below 1yr,0.0
+categorical__Service_year_of_vehicle_2-5yrs,0.0
+categorical__Type_of_vehicle_Unknown,0.0
+categorical__Owner_of_vehicle_Other,0.0
+categorical__Service_year_of_vehicle_1-2yr,0.0
+categorical__Type_of_vehicle_Turbo,0.0
+categorical__Area_accident_occured_Recreational areas,0.0
+categorical__Area_accident_occured_Rural village areas,0.0
+categorical__Area_accident_occured_Rural village areasOffice areas,0.0
+categorical__Area_accident_occured_Other,0.0
+categorical__Area_accident_occured_Industrial areas,0.0
+categorical__Area_accident_occured_Market areas,0.0
+categorical__Area_accident_occured_Hospital areas,0.0
+categorical__Lanes_or_Medians_One way,0.0
+categorical__Defect_of_vehicle_5,0.0
+categorical__Type_of_vehicle_Ridden horse,0.0
+categorical__Type_of_vehicle_Special vehicle,0.0
+categorical__Type_of_vehicle_Public (12 seats),0.0
+categorical__Type_of_vehicle_Public (13?45 seats),0.0
+categorical__Owner_of_vehicle_Organization,0.0
+categorical__Type_of_vehicle_Public (> 45 seats),0.0
+categorical__Type_of_vehicle_Taxi,0.0
+categorical__Type_of_vehicle_Motorcycle,0.0
+categorical__Type_of_vehicle_Other,0.0
+categorical__Type_of_vehicle_Bajaj,0.0
+categorical__Type_of_vehicle_Lorry (11?40Q),0.0
+categorical__Type_of_vehicle_Lorry (41?100Q),0.0
+categorical__Type_of_vehicle_Bicycle,0.0
+categorical__Type_of_vehicle_Long lorry,0.0
+categorical__Road_allignment_Unknown,0.0
+categorical__Road_allignment_Tangent road with rolling terrain,0.0
+categorical__Road_allignment_Tangent road with mountainous terrain and,0.0
+categorical__Road_allignment_Tangent road with mild grade and flat terrain,0.0
+categorical__Road_allignment_Steep grade downward with mountainous terrain,0.0
+categorical__Road_allignment_Steep grade upward with mountainous terrain,0.0
+categorical__Road_allignment_Gentle horizontal curve,0.0
+categorical__Road_allignment_Sharp reverse curve,0.0
+categorical__Lanes_or_Medians_Two-way (divided with broken lines road marking),0.0
+categorical__Lanes_or_Medians_Two-way (divided with solid lines road marking),0.0
+categorical__Road_allignment_Escarpments,0.0
+categorical__Lanes_or_Medians_Unknown,0.0
+categorical__Area_accident_occured_School areas,0.0
+categorical__Area_accident_occured_Unknown,0.0
+categorical__Lanes_or_Medians_Double carriageway (median),0.0
+categorical__Road_surface_type_Earth roads,0.0
+categorical__Road_surface_conditions_Snow,0.0
+categorical__Road_surface_conditions_Flood over 3cm. deep,0.0
+categorical__Road_surface_type_Unknown,0.0
+categorical__Road_surface_type_Other,0.0
+categorical__Road_surface_type_Asphalt roads with some distress,0.0
+categorical__Light_conditions_Darkness - lights lit,0.0
+categorical__Light_conditions_Darkness - lights unlit,0.0
+categorical__Road_surface_conditions_Wet or damp,0.0
+categorical__Weather_conditions_Fog or mist,0.0
+categorical__Weather_conditions_Cloudy,0.0
+categorical__Weather_conditions_Other,0.0
+categorical__Types_of_Junction_X Shape,0.0
+categorical__Types_of_Junction_Unknown,0.0
+categorical__Types_of_Junction_Other,0.0
+categorical__Types_of_Junction_T Shape,0.0
+categorical__Types_of_Junction_O Shape,0.0
+categorical__Type_of_collision_Collision with pedestrians,0.0
+categorical__Weather_conditions_Windy,0.0
+categorical__Weather_conditions_Raining and Windy,0.0
+categorical__Weather_conditions_Snow,0.0
+categorical__Weather_conditions_Raining,0.0
+categorical__Type_of_collision_Collision with roadside objects,0.0
+categorical__Type_of_collision_Fall from vehicles,0.0
+categorical__Type_of_collision_Collision with roadside-parked vehicles,0.0
+categorical__Vehicle_movement_Entering a junction,0.0
+categorical__Vehicle_movement_Getting off,0.0
+categorical__Vehicle_movement_Going straight,0.0
+categorical__Type_of_collision_Other,0.0
+categorical__Type_of_collision_Rollover,0.0
+categorical__Type_of_collision_Unknown,0.0
+categorical__Type_of_collision_Vehicle with vehicle collision,0.0
+categorical__Type_of_collision_With Train,0.0
+categorical__Vehicle_movement_Reversing,0.0
+categorical__Vehicle_movement_Parked,0.0
+categorical__Vehicle_movement_Overtaking,0.0
+categorical__Vehicle_movement_Other,0.0
+categorical__Vehicle_movement_Moving Backward,0.0
+categorical__Vehicle_movement_Waiting to go,0.0
+categorical__Vehicle_movement_Stopping,0.0
+categorical__Vehicle_movement_U-Turn,0.0
+categorical__Pedestrian_movement_Crossing from offside - masked by  parked or statioNot a Pedestrianry vehicle,0.0
+categorical__Pedestrian_movement_Crossing from nearside - masked by parked or statioNot a Pedestrianry vehicle,0.0
+categorical__Pedestrian_movement_Crossing from driver's nearside,0.0
+"categorical__Pedestrian_movement_In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing)",0.0
+categorical__Pedestrian_movement_Not a Pedestrian,0.0
+"categorical__Pedestrian_movement_In carriageway, statioNot a Pedestrianry - not crossing  (standing or playing) - masked by parked or statioNot a Pedestrianry vehicle",0.0
+"categorical__Pedestrian_movement_Walking along in carriageway, facing traffic",0.0
+"categorical__Pedestrian_movement_Walking along in carriageway, back to traffic",0.0

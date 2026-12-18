@@ -1,0 +1,2 @@
+{'classifier__class_weight': None, 'classifier__criterion': 'entropy', 'classifier__max_depth': 8, 'classifier__min_samples_leaf': 5, 'classifier__min_samples_split': 10}
+Best CV F1: 0.3547392275250717
